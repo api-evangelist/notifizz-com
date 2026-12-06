@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Notifizz is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://notifizz.com
+Notifizz is a European AI‑native notification platform that lets SaaS teams orchestrate email, in‑app notifications and web‑push. It offers a real‑time notification center, event‑driven marketing tools, and a privacy‑friendly architecture that keeps customer data on the client side. The service is delivered via official SDKs for Node.js, Java and PHP, with no public REST API.
+
+**Areas:** Notifications · AI · Email · In‑app Messaging · Developer Tools · Analytics
+
+## Notifizz on APIs.io
+
+Everything profiled for Notifizz is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/notifizz-com/](https://apis.io/providers/notifizz-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Notifizz API](https://apis.io/apis/notifizz-com/notifizz-api/) — Notifizz provides SDKs for integration; no public REST API is documented.
+- [Notifizz API](https://apis.io/apis/notifizz-com/notifizz-com-api/) — Notifizz API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [PostV1AddressesEraseRequest](https://apis.io/schemas/notifizz-com/notifizz-com-post-v1-addresses-erase-request/)
+- [PostV1AddressesEraseResponse](https://apis.io/schemas/notifizz-com/notifizz-com-post-v1-addresses-erase-response/)
+- [PostV1AddressesExportRequest](https://apis.io/schemas/notifizz-com/notifizz-com-post-v1-addresses-export-request/)
+- [PostV1SubjectsExportByExternalIdRequest](https://apis.io/schemas/notifizz-com/notifizz-com-post-v1-subjects-export-by-external-id-request/)
+- [PostV1UsersAuthRequest](https://apis.io/schemas/notifizz-com/notifizz-com-post-v1-users-auth-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Notifizz Com Context](https://apis.io/jsonld/notifizz-com/notifizz-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Notifizz API Rules](https://apis.io/rules/notifizz-com/notifizz-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Notifizz Authentication](https://apis.io/security/notifizz-com/notifizz-com-authentication/)
+- [Notifizz Domain Security](https://apis.io/security/notifizz-com/notifizz-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Notifizz Plans Pricing](https://apis.io/plans/notifizz-com/notifizz-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://notifizz.com)
+- [Documentation](https://notifizz.com/docs)
+- [Getting started](https://notifizz.com/docs/quickstart/tutorial)
+- [Pricing](https://notifizz.com/pricing)
+- [Blog](https://notifizz.com/blog)
+- [Terms of service](https://notifizz.com/terms)
+- [Privacy policy](https://notifizz.com/privacy)
+- [GitHub](https://github.com/notifizz)
+
+## API Evangelist rating
+
+**Kin Score 51.7** — developing · rubric 0.30.0 · scored 2026-12-06
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 48.5 |
+
+**Agent readiness 38.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/notifizz-com/](https://apis.io/providers/notifizz-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Notifizz: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/notifizz-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
