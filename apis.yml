@@ -1,0 +1,30 @@
+aid: notifizz-com
+name: Notifizz
+description: 'Notifizz is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/notifizz-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://notifizz.com
+- type: Documentation
+  url: https://notifizz.com/docs
+x-submission-notes: 'Notifizz is a European notification platform for SaaS teams: email, a real-time in-app
+  notification center, and web push (closed beta). Integration goes through our official SDKs rather than
+  a public REST API: backend SDKs for Node.js (@notifizz/nodejs), Java and PHP (notifizz/php), and in-app
+  notif'
+x-submission-probe: 2026-12-06 root 200 517771, invented path 404, docs 200
